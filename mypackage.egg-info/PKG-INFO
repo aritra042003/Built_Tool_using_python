@@ -1,0 +1,33 @@
+Metadata-Version: 2.4
+Name: mypackage
+Version: 1.0.0
+Summary: A simple example package using setuptools
+Home-page: https://github.com/aritra042003/mypackage
+Author: Aritra Pain
+Author-email: aritra042003@gmail.com
+Classifier: Programming Language :: Python :: 3
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: requests>=2.30.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# My Setuptools Project
+
+A sample Python project demonstrating how to use `setuptools`.
+
+## How to Run
+
+```bash
+pip install .
+runapp
